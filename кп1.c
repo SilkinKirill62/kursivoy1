@@ -42,7 +42,7 @@ int oper(int** matrix, int n, int k, int* matres) {
 			ct++;
 		}
 	}
-	return oper;
+	return ct;
 }
 void print(int** matrix, int n, int* matres,int vibor1) {
 	switch (vibor1) {
