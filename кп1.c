@@ -19,14 +19,6 @@ int zapMat(int** matrix, int n, int vibor) {
 				matrix[i][c] = rand() % 101 - 50;
 		}
 		break;
-	default:
-		printf("Ошибка");
-		for (int i = 0; i < n;i++) {
-			free(matrix[i]);
-		}
-		free(matrix);
-		matrix = NULL;
-		return 0;
 	}
 	return zapMat;
 }
